@@ -1,0 +1,20 @@
+.container{
+    width: 90%;
+    margin: 30px;
+    padding: 50px;
+    border: 3px solid #ccc
+
+}
+.box{
+margin: 10px;
+padding: 15px;
+border: 2px seagreen;
+
+}
+.box1 {background-color:
+     blueviolet;}
+.box2 {background-color: 
+    aqua;}
+.box3 {background-color:
+     blue;}
+     
